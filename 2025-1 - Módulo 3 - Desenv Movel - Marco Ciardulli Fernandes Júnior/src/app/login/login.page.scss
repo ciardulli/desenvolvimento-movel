@@ -1,0 +1,50 @@
+ion-content {
+  --background: #dcdcdc; // fundo da tela (ajuste conforme necessário)
+
+  ion-item {
+    --background: #1e1e1e; // fundo dos campos
+    --color: #ffffff;      // cor do texto dos itens
+
+    border-radius: 6px;
+    margin-bottom: 10px;
+  }
+
+  ion-label {
+    color: #ffffff !important; // cor do texto do label
+  }
+
+  ion-input {
+    color: #ffffff !important; // cor do texto digitado
+
+    &::part(native) {
+      color: #ffffff !important;
+    }
+
+    &::part(native)::placeholder {
+      color: #ffffff !important; // placeholder moderno
+    }
+
+    // compatibilidade com navegadores diferentes
+    &::part(native)::-webkit-input-placeholder {
+      color: #ffffff !important;
+    }
+
+    &::part(native):-moz-placeholder {
+      color: #ffffff !important;
+    }
+
+    &::part(native)::-moz-placeholder {
+      color: #ffffff !important;
+    }
+
+    &::part(native):-ms-input-placeholder {
+      color: #ffffff !important;
+    }
+  }
+
+  ion-button {
+    --background: #737373; // cor do botão
+    --color: #ffffff;      // cor do texto do botão
+    font-weight: bold;
+  }
+}

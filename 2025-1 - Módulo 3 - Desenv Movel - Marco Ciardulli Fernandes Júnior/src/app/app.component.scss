@@ -1,0 +1,35 @@
+ion-menu {
+  --background: #1e1e1e; /* Cor de fundo do menu */
+  color: #ffffff;        /* Cor padrão do texto */
+
+  ion-header {
+    --background: #2c2c2c; /* Cor do cabeçalho do menu */
+    ion-title {
+      color: #1e1e1e;
+    }
+  }
+
+  
+  ion-content {
+    --background: #1e1e1e; /* Fundo da área de conteúdo */
+  }
+
+  ion-list {
+    ion-item {
+      --color: #ffffff;            /* Cor do texto */
+      --background: transparent;   /* Fundo dos itens */
+      border-bottom: 1px solid #333; /* Linha separadora (opcional) */
+
+      &:hover {
+        --background: #333333;
+      }
+
+      &.item-selected {
+        --background: #fff;
+        --color: #00ccff; /* Cor do texto quando ativo */
+      }
+    }
+  }
+}
+
+

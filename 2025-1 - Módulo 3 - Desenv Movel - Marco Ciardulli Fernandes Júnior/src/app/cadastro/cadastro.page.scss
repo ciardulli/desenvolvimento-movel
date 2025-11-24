@@ -1,0 +1,49 @@
+ion-content {
+  --background: #dcdcdc; // fundo da tela, você pode trocar por #1e1e1e se quiser tela escura inteira
+
+  ion-item {
+    --background: #1e1e1e;
+    --color: #ffffff;
+
+    border-radius: 6px;
+    margin-bottom: 10px;
+  }
+
+  ion-label {
+    color: #ffffff !important;
+  }
+
+  ion-input {
+    color: #ffffff !important;
+
+    &::part(native) {
+      color: #ffffff !important;
+    }
+
+    &::part(native)::placeholder {
+      color: #ffffff !important;
+    }
+
+    &::part(native)::-webkit-input-placeholder {
+      color: #ffffff !important;
+    }
+
+    &::part(native):-moz-placeholder {
+      color: #ffffff !important;
+    }
+
+    &::part(native)::-moz-placeholder {
+      color: #ffffff !important;
+    }
+
+    &::part(native):-ms-input-placeholder {
+      color: #ffffff !important;
+    }
+  }
+
+  ion-button.btn-cadastrar {
+    --background: #7a7a7a;
+    --color: #ffffff;
+    font-weight: bold;
+  }
+}
